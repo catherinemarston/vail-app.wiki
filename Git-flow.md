@@ -1,4 +1,4 @@
-Welcome to the vail-app wiki!`<br>`
+ Welcome to the vail-app wiki!`<br>`
 1. git pull (on master branch)`<br>`
 2. git checkout -b <branchname>`<br>`
 3. make changes`<br>`
